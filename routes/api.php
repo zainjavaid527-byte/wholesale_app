@@ -46,8 +46,7 @@ Route::prefix('clients')->name('clients.')->group(function () {
     Route::post('/store', [ClientController::class, 'store'])->name('store');
     Route::get('/show/{client}', [ClientController::class, 'show'])->name('show');
     Route::put('/update/{client}', [ClientController::class, 'update'])->name('update');
-    Route::delete('/delete/{client}', [ClientController::class, 'destroy'])->name('destroy');
-    
+    Route::delete('/delete/{client}', [ClientController::class, 'destroy'])->name('destroy');    
 });
 
 
